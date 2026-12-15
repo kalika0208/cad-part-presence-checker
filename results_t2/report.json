@@ -1,0 +1,226 @@
+[
+  {
+    "name": "side_cover",
+    "stencil": 1,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "box",
+    "stencil": 2,
+    "status": "PRESENT",
+    "score": 1.0,
+    "area_px": 2524909
+  },
+  {
+    "name": "slanted_plate",
+    "stencil": 3,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "small_washer_2",
+    "stencil": 4,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "small_washer_1",
+    "stencil": 5,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "large_washer_5",
+    "stencil": 6,
+    "status": "ABSENT",
+    "score": 0.319,
+    "area_px": 12227
+  },
+  {
+    "name": "large_washer_4",
+    "stencil": 7,
+    "status": "PRESENT",
+    "score": 1.0,
+    "area_px": 22212
+  },
+  {
+    "name": "large_washer_3",
+    "stencil": 8,
+    "status": "ABSENT",
+    "score": 0.237,
+    "area_px": 10888
+  },
+  {
+    "name": "large_washer_2",
+    "stencil": 9,
+    "status": "PRESENT",
+    "score": 0.657,
+    "area_px": 14913
+  },
+  {
+    "name": "large_washer_1",
+    "stencil": 10,
+    "status": "PRESENT",
+    "score": 1.0,
+    "area_px": 20523
+  },
+  {
+    "name": "M10_nuts_5",
+    "stencil": 11,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "M10_nuts_4",
+    "stencil": 12,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "M10_nuts_3",
+    "stencil": 13,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "M10_nuts_2",
+    "stencil": 14,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "M10_nuts_1",
+    "stencil": 15,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "M8_nuts_3",
+    "stencil": 16,
+    "status": "PRESENT",
+    "score": 0.713,
+    "area_px": 5765
+  },
+  {
+    "name": "M8_nuts_6",
+    "stencil": 17,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "M8_nuts_5",
+    "stencil": 18,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "M8_nuts_4",
+    "stencil": 19,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "M8_nuts_1",
+    "stencil": 20,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "M8_nuts_2",
+    "stencil": 21,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+    "stencil": 22,
+    "status": "PRESENT",
+    "score": 0.612,
+    "area_px": 18610
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+    "stencil": 23,
+    "status": "PRESENT",
+    "score": 1.0,
+    "area_px": 22910
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+    "stencil": 24,
+    "status": "PRESENT",
+    "score": 1.0,
+    "area_px": 28402
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+    "stencil": 25,
+    "status": "PRESENT",
+    "score": 1.0,
+    "area_px": 29119
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+    "stencil": 26,
+    "status": "PRESENT",
+    "score": 0.572,
+    "area_px": 18519
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+    "stencil": 27,
+    "status": "PRESENT",
+    "score": 0.756,
+    "area_px": 2584
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+    "stencil": 28,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+    "stencil": 29,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+    "stencil": 30,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+    "stencil": 31,
+    "status": "NOT_VISIBLE_IN_VIEW",
+    "score": null,
+    "area_px": 0
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+    "stencil": 32,
+    "status": "PRESENT",
+    "score": 1.0,
+    "area_px": 4860
+  }
+]
